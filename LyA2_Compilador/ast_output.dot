@@ -1,0 +1,29 @@
+digraph AST {
+    rankdir=TB;
+    node [shape=box, style="filled", color="#B8DFE6"];
+    N0 [label="PROGRAMA"];
+    N1 [label="Error: CL"];
+    N0 -> N1;
+    N2 [label="res (ID)"];
+    N0 -> N2;
+    N3 [label="Error: LLA"];
+    N0 -> N3;
+    N4 [label="SENTENCIAS"];
+    N5 [label="ASIGNACION"];
+    N6 [label="variable (ID)"];
+    N5 -> N6;
+    N7 [label="Error: ODA"];
+    N5 -> N7;
+    N8 [label="EXPRESION"];
+    N9 [label="FACTOR"];
+    N10 [label="var"];
+    N9 -> N10;
+    N8 -> N9;
+    N5 -> N8;
+    N11 [label="Error: FI"];
+    N5 -> N11;
+    N4 -> N5;
+    N0 -> N4;
+    N12 [label="Error: LLC"];
+    N0 -> N12;
+}
